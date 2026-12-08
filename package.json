@@ -1,0 +1,12 @@
+{
+  "name": "trove-earthquake-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check api/earthquakes.js && node --check api/health.js && node --check lib/earthquake.js"
+  },
+  "engines": { "node": ">=20" }
+}
